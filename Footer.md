@@ -1,1 +1,0 @@
-## [Click Here – Because You’ll Mess It Up Without It. README or Regret It.](https://github.com/RzrZrx/Gluetun-Nginx-Port-Updater-Script-For-unRAID/blob/main/Setup/Gluetun%20Nginx%20Port%20Forwarding%20Proxy%20Setup%20Guide.md)
